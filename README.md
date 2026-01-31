@@ -14,6 +14,12 @@ with **IP logging** for basic security analysis.
 - JavaScript
 - HTML & CSS
 
+## ▶️ How to Run
+1. Install XAMPP
+2. Copy project to htdocs
+3. Start Apache
+4. Open browser → http://localhost/security--quiz 
+
 ## 📌 Use Case
 This project is useful for:
 - Cyber Security students
